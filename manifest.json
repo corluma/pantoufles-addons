@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "addons": [
+    {
+      "id": "AuraSimple",
+      "name": "AuraSimple",
+      "desc": "Affiche l'icone d'un sort (contour brillant) seulement quand il est utilisable. /as",
+      "version": "0.4.0",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/AuraSimple-0.4.0.zip",
+      "sha256": "f7016ad2c226d7482373be2a01b802f564b4395fb14447d4c70a2357518a45f8",
+      "size": 18042
+    },
+    {
+      "id": "GroupDebuffs",
+      "name": "GroupDebuffs",
+      "desc": "Affiche tous les debuffs des ennemis sur les barres de nom du jeu, pas seulement les tiens. /gd",
+      "version": "0.3.0",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/GroupDebuffs-0.3.0.zip",
+      "sha256": "bf16dad44be31d3e62999ddeeafe88e9a5f40776d561aa8c3bd443af7fb61515",
+      "size": 11657
+    },
+    {
+      "id": "QuestShare",
+      "name": "QuestShare",
+      "desc": "Partage tes quêtes avec ton groupe, par session. /qs",
+      "version": "0.3.0",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/QuestShare-0.3.0.zip",
+      "sha256": "a47bfcecf1d82b87febc44679dfc180742aa02cfcb4472ffeee68dc283e91f98",
+      "size": 15505
+    },
+    {
+      "id": "RogueBlades",
+      "name": "RogueBlades",
+      "desc": "Tes deux armes à l'écran : poison ou pierre à aiguiser en un clic droit. Voleurs. /rb",
+      "version": "0.1.4",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.1.4.zip",
+      "sha256": "e616f978afc2087052c8c91a1ec0ed00a30ff836aed3eef38d1628f149cd4efc",
+      "size": 23361
+    }
+  ]
+}
