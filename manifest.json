@@ -32,10 +32,10 @@
       "id": "RogueBlades",
       "name": "Primed",
       "desc": "Tes armes à l'écran (poisons, sorts d'arme du chaman, pierres), le buff de nourriture et la roue des totems. Chaque partie s'active selon la classe. /primed ou /rb",
-      "version": "0.5.0",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.5.0.zip",
-      "sha256": "83163a9c01d2373da1404abe0ec684acb71b4cc02dfe23ca2941149b98b08ee8",
-      "size": 55107
+      "version": "0.5.1",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.5.1.zip",
+      "sha256": "392154835523a5afbf20e5c452bf8102cfd06bcab4c081f411ac895837fc3b2e",
+      "size": 55616
     }
   ]
 }
