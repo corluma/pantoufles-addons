@@ -30,12 +30,12 @@
     },
     {
       "id": "RogueBlades",
-      "name": "RogueBlades",
-      "desc": "Tes deux armes à l'écran : poison ou pierre à aiguiser en un clic droit. Voleurs. /rb",
-      "version": "0.1.4",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.1.4.zip",
-      "sha256": "e616f978afc2087052c8c91a1ec0ed00a30ff836aed3eef38d1628f149cd4efc",
-      "size": 23361
+      "name": "Primed",
+      "desc": "Tes armes à l'écran (poisons, sorts d'arme du chaman, pierres), le buff de nourriture et la roue des totems. Chaque partie s'active selon la classe. /primed ou /rb",
+      "version": "0.2.0",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.2.0.zip",
+      "sha256": "ab3a3dc517ce3e9b1d2aaeda96266d931a26e7ac2b23c5943ee6f7e9bddce92a",
+      "size": 38639
     }
   ]
 }
