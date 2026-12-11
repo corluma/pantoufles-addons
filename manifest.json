@@ -30,12 +30,12 @@
     },
     {
       "id": "RogueBlades",
-      "name": "Primed",
-      "desc": "Tes armes à l'écran (poisons, sorts d'arme du chaman, pierres), le buff de nourriture, la roue des totems (chaman) et des formes (druide). Chaque partie s'active selon la classe. /primed ou /rb",
-      "version": "0.6.0",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.6.0.zip",
-      "sha256": "f56432da16ced156dc445aef65568a60e27a25106a2b1b5c32e50f60055a0415",
-      "size": 58777
+      "name": "Post-it",
+      "desc": "Tes armes à l'écran (poisons, sorts d'arme du chaman, pierres), le buff de nourriture, la roue des totems (chaman) et des formes (druide). Chaque partie s'active selon la classe. /postit, /primed ou /rb",
+      "version": "0.6.1",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.6.1.zip",
+      "sha256": "07f79586ceb290d82a8f297ce52d8105ae416de4578e019e7cb13c99ed180ec9",
+      "size": 58794
     }
   ]
 }
