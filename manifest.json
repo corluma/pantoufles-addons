@@ -32,10 +32,10 @@
       "id": "RogueBlades",
       "name": "Post-it",
       "desc": "Tes armes à l'écran (poisons, sorts d'arme du chaman, pierres), le buff de nourriture, la roue des totems (chaman) et des formes (druide). Chaque partie s'active selon la classe. /postit, /primed ou /rb",
-      "version": "0.7.6",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.7.6.zip",
-      "sha256": "6bb85ee091714bded4fd61b38f508509b4679e9f62fab252390c2aa72dd51142",
-      "size": 65238
+      "version": "0.7.7",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.7.7.zip",
+      "sha256": "263063f66dc20d23683bb1579b0b8c5f03b2c68f5575aa72a3ca315117f7feb2",
+      "size": 65547
     }
   ]
 }
