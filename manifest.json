@@ -14,10 +14,10 @@
       "id": "FirstAid",
       "name": "First Aid",
       "desc": "Un bouton de soin qui s'allume quand ta vie passe sous un seuil : un clic et tu bois ta potion, ta pierre de soins, ton bandage ou ton sort de soin. /firstaid ou /soin",
-      "version": "0.1.3",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/FirstAid-0.1.3.zip",
-      "sha256": "97657711d6511fbcf6c811e3ed4a03a58f3243796002652e4173e66a4108d884",
-      "size": 18198
+      "version": "0.1.4",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/FirstAid-0.1.4.zip",
+      "sha256": "d27cc54191b4a04fa2454ab3096f2bf085c01c4750b0b43cd9087a6c8822aecc",
+      "size": 18719
     },
     {
       "id": "GroupDebuffs",
