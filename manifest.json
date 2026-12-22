@@ -45,6 +45,15 @@
       "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/RogueBlades-0.7.9.zip",
       "sha256": "3bba9ef53ede77a00f5e8b58b94dc78d88661ddd33a62ef052f29ec330daa890",
       "size": 66697
+    },
+    {
+      "id": "ZoneJournal",
+      "name": "ZoneJournal",
+      "desc": "Toutes les quêtes d'une zone, leurs suites et leur carte. /zj",
+      "version": "0.1.0",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZoneJournal-0.1.0.zip",
+      "sha256": "ca4bc26bffc6d63a161172d79b1140e2b3b7ba0d9d4a2008b4e1d2c7a33eabf6",
+      "size": 76885
     }
   ]
 }
