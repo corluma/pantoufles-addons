@@ -50,10 +50,10 @@
       "id": "ZoneJournal",
       "name": "ZoneJournal",
       "desc": "Toutes les quêtes d'une zone, leurs suites et leur carte. /zj",
-      "version": "0.7.1",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZoneJournal-0.7.1.zip",
-      "sha256": "04b008932b20ca608d2b7fd8f25e2b46060e8fcab17935cb3d6187779249e828",
-      "size": 98814
+      "version": "0.8.0",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZoneJournal-0.8.0.zip",
+      "sha256": "65c9b6e38e7716e969fb616fc22024617b67aa5e1213066de9bcdbbaa9d1b443",
+      "size": 109076
     }
   ]
 }
