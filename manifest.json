@@ -47,13 +47,13 @@
       "size": 66827
     },
     {
-      "id": "ZoneJournal",
-      "name": "ZoneJournal",
-      "desc": "Toutes les quêtes d'une zone, leurs suites et leur carte. /zj",
-      "version": "0.13.0",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZoneJournal-0.13.0.zip",
-      "sha256": "8f25a318a17f00ce5c0c9ad608879ea1d067373001c665dc39807290c108ed3b",
-      "size": 150351
+      "id": "ZonePlanner",
+      "name": "Zone Planner",
+      "desc": "Prépare une zone : ses quêtes, village par village, et quoi acheter avant. /zp",
+      "version": "0.14.0",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZonePlanner-0.14.0.zip",
+      "sha256": "e9976d389c7d98c1dc127f33c74017676b25efbf77d00a9dbc02744969d26798",
+      "size": 162864
     }
   ]
 }
