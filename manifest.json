@@ -50,10 +50,10 @@
       "id": "ZoneQuests",
       "name": "Zone Quests",
       "desc": "Toutes les quêtes de toutes les zones : disponibles, bloquées et terminées. /zq",
-      "version": "0.15.0",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZoneQuests-0.15.0.zip",
-      "sha256": "ecc07c3ae14b53761d7f18aa1e31a059ef4f810241087f7e32cb8c9b08a5d046",
-      "size": 161853
+      "version": "0.15.1",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZoneQuests-0.15.1.zip",
+      "sha256": "2b7b533d2a8cdfec8555f6d7f6bd7f252547f82db021e2c5709b7ecb4f3017f3",
+      "size": 162132
     }
   ]
 }
