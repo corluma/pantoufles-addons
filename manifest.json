@@ -47,13 +47,13 @@
       "size": 66827
     },
     {
-      "id": "ZonePlanner",
-      "name": "Zone Planner",
-      "desc": "Prépare une zone : ses quêtes, village par village, et quoi acheter avant. /zp",
-      "version": "0.14.0",
-      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZonePlanner-0.14.0.zip",
-      "sha256": "e9976d389c7d98c1dc127f33c74017676b25efbf77d00a9dbc02744969d26798",
-      "size": 162864
+      "id": "ZoneQuests",
+      "name": "Zone Quests",
+      "desc": "Toutes les quêtes de toutes les zones : disponibles, bloquées et terminées. /zq",
+      "version": "0.15.0",
+      "url": "https://raw.githubusercontent.com/corluma/pantoufles-addons/main/addons/ZoneQuests-0.15.0.zip",
+      "sha256": "ecc07c3ae14b53761d7f18aa1e31a059ef4f810241087f7e32cb8c9b08a5d046",
+      "size": 161853
     }
   ]
 }
